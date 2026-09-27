@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nikon-objektiivien demokuvat</title>
+<meta name="description" content="Nikon D7000 -rungolla otetut testikuvat kuudella objektiivilla. Alkuperäiset JPEG-tiedostot ladattavissa.">
+<link rel="stylesheet" href="tyyli.css">
+</head>
+<body>
+<main>
+<header class="sivu">
+  <h1>Nikon-objektiivien demokuvat</h1>
+  <p class="johdanto">Kuvat on otettu Nikon D7000 -rungolla kirkkaassa päivänvalossa. Useimmissa sarjoissa toistuu sama satamanäkymä. JPEG-kuvat ovat suoraan kamerasta, eikä niitä ole muokattu. Jokaisen kuvan alkuperäisen tiedoston voi avata tai ladata kuvan alta.</p>
+  <dl class="tiedot">
+    <div><dt>Paikka</dt><dd>Helsinki, Herttoniemenranta</dd></div>
+    <div><dt>Päivä</dt><dd>27.9.2026, iltapäivä</dd></div>
+    <div><dt>Runko</dt><dd>Nikon D7000</dd></div>
+    <div><dt>Asetukset</dt><dd>Aukon esivalinta. Polttoväli, aukko, suljinaika ja ISO on luettu kunkin kuvan tiedostosta.</dd></div>
+  </dl>
+  <nav aria-label="Objektiivit">
+    <ol>
+{{NAV}}
+    </ol>
+  </nav>
+</header>
+{{SECTIONS}}
+<footer><p>Kuvaa napsauttamalla avautuu suuri kuva. Alkuperäisen JPEG-tiedoston voi katsoa 100 prosentin koossa.</p></footer>
+</main>
+<dialog id="katselin" aria-label="Kuvan katselu">
+  <img alt="">
+  <div class="palkki">
+    <span class="teksti"></span>
+    <a class="alkuperainen" href="#">Avaa alkuperäinen JPEG</a>
+    <button type="button" data-suunta="-1" aria-label="Edellinen">←</button>
+    <button type="button" data-suunta="1" aria-label="Seuraava">→</button>
+    <button type="button" class="sulje">Sulje</button>
+  </div>
+</dialog>
+<script src="katselin.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+# Alkuperäiset kamerakansiot: NEF-tiedostot ja JPEG-kaksoiskappaleet (photos/ on julkaistava kopio)
+testikuvat/
+*.NEF
+*.nef
+*.NRW
+
+# Rakennusvaiheen tuotos ja välitiedostot
+_site/
+.venv/
+__pycache__/
+.DS_Store
+.claude/launch.json
+
+# Kuvat, joita ei näytetä sivulla, eivät kuulu julkiseen repositorioon
+photos/*/muu/
+photos/*/hylatty/
